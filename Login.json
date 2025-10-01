@@ -1,0 +1,35 @@
+[
+  {
+    "username": "vernotexranzz",
+    "password": "adminranzz",
+    "role": "admin"
+  },
+  {
+    "username": "vipuser",
+    "password": "vippass",
+    "role": "vip"
+  },
+  {
+    "username": "ranzzxowner",
+    "password": "owner123",
+    "role": "owner"
+  },
+  {
+    "username": "reseller1",
+    "password": "resellerpass",
+    "role": "reseller"
+  },
+  {
+    "username": "member1",
+    "password": "memberpass",
+    "role": "member"
+  },
+  {
+    "username": "ranzzxvvip",
+    "password": "vvip123",
+    "role": "vip",
+    "expiry": "permanent",
+    "createdBy": "Notdevgwmah",
+    "createdAt": 1757763426194
+  }
+]
